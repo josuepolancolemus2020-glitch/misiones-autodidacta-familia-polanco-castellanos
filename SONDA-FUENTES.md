@@ -1,6 +1,6 @@
 # Sonda de fuentes · La Criba 🪶
 
-**2026-11-01** · 43 fuentes, 116 direcciones candidatas probadas.
+**2026-12-02** · 43 fuentes, 116 direcciones candidatas probadas.
 
 > ℹ️ Sin `CRIBA_MAILTO`: no se usó la cola educada de Crossref y OpenAlex. Funciona igual, con menos prioridad.
 
@@ -28,7 +28,7 @@ Ninguna de las cinco últimas es «no existe», y la diferencia es lo que import
 
 | Fuente | Racimo | Formato | Ítems | Resumen | DOI | Idioma | Ritmo |
 |---|---|---|---|---|---|---|---|
-| The Conversation (español) | A·C·G | `atom` | 31 | · | ✅ | en⚠es | 20.7/día |
+| The Conversation (español) | A·C·G | `atom` | 29 | ✅ | ✅ | en⚠es | 39.2/día |
 | Agencia SINC | A·G | **⚠️ sin canal** | · | · | · | · | · |
 | Nada es Gratis (FEDEA) | C | `rss` | 15 | ✅ | · | es | 0.8/día |
 | SciELO | A·C | `rss` | 10 | ✅ | ✅ | en⚠es | 0.1/día |
@@ -36,27 +36,27 @@ Ninguna de las cinco últimas es «no existe», y la diferencia es lo que import
 | Dialnet | A·C·G | `oai-pmh` | 100 | ✅ | · | es~ | ? |
 | CEPAL | C | **🚫 rechaza recolectores** | · | · | · | · | · |
 | BID · Banco Interamericano de Desarrollo | C | **🚫 rechaza recolectores** | · | · | · | · | · |
-| SIECA | C | `rss` | 10 | ✅ | · | es | 0.7/día |
+| SIECA | C | `rss` | 10 | ✅ | · | es | 0.6/día |
 | Banco Central de Honduras | C·HN | **⚠️ sin canal** | · | · | · | · | · |
-| CNBS · Comisión Nacional de Bancos y Seguros | C·HN | `rss` | 10 | · | · | es | 0.6/día |
+| CNBS · Comisión Nacional de Bancos y Seguros | C·HN | `rss` | 10 | ✅ | · | es | 0.5/día |
 | INE Honduras | C·HN | **🚫 rechaza recolectores** | · | · | · | · | · |
 | COHEP | C·HN | `rss` | 10 | ✅ | · | es | 0/día |
 | FOSDEH | C·HN | **❌ no responde** | · | · | · | · | · |
-| Bolsa Centroamericana de Valores | C·HN | `rss` | 10 | ✅ | · | en⚠es | 1.6/día |
+| Bolsa Centroamericana de Valores | C·HN | `rss` | 10 | ✅ | · | en | 1.5/día |
 
 ### Fase 2
 
 | Fuente | Racimo | Formato | Ítems | Resumen | DOI | Idioma | Ritmo |
 |---|---|---|---|---|---|---|---|
-| OpenAlex | todos | `json` | 5 | ✅ | ✅ | en | ? |
+| OpenAlex | todos | `json` | 5 | ✅ | ✅ | de⚠en | ? |
 | Crossref | todos | `json` | 5 | · | ✅ | es~ | ? |
 | Semantic Scholar | todos | **⏳ limitada (429)** | · | · | · | · | · |
 | Europe PMC | A·D | `json` | 5 | ✅ | ✅ | en | ? |
 | Cochrane Library | A | **❌ no responde** | · | · | · | · | · |
 | Nature Human Behaviour | A | **⚠️ sin canal** | · | · | · | · | · |
 | NEP · New Economics Papers | C | **⚠️ sin canal** | · | · | · | · | · |
-| NBER Working Papers | C | `rss` | 35 | ✅ | · | en~ | ? |
-| Retraction Watch | G | `rss` | 10 | ✅ | ✅ | en | 1/día |
+| NBER Working Papers | C | `rss` | 25 | ✅ | · | en~ | ? |
+| Retraction Watch | G | `rss` | 10 | ✅ | ✅ | en | 0.9/día |
 | Data Colada | G | `rss` | 50 | ✅ | · | en | 0/día |
 | Royal Society Open Science | G | **🚫 rechaza recolectores** | · | · | · | · | · |
 | World Inequality Lab | C | `rss` | 1 | · | · | en | 2024-08-23 |
@@ -83,8 +83,8 @@ fuente cabe en una edición diaria o la ahoga.
   - `https://www.cepal.org/es/rss/publicaciones` → 403 · html · 0 ítems
   - `https://www.cepal.org/es` → 403 · html · 0 ítems
 - **BID · Banco Interamericano de Desarrollo** — rechaza
-  - `https://blogs.iadb.org/es/feed/` → 403 · html · 0 ítems
-  - `https://blogs.iadb.org/feed/` → 403 · html · 0 ítems
+  - `https://blogs.iadb.org/es/feed/` → 503 · html · 0 ítems
+  - `https://blogs.iadb.org/feed/` → 503 · html · 0 ítems
   - `https://publications.iadb.org/es/rss` → 403 · html · 0 ítems
 - **Banco Central de Honduras** — sin canal
   - `https://www.bch.hn/rss` → 404 · html · 0 ítems
@@ -128,7 +128,7 @@ fuente cabe en una edición diaria o la ahoga.
   - `https://nuso.org/rss.xml` → 500 · html · 0 ítems
 - **CTXT · Contexto y Acción** — rechaza
   - `https://ctxt.es/rss/` → 403 · html · 0 ítems
-  - `https://ctxt.es/es/rss` → 200 · html · 0 ítems
+  - `https://ctxt.es/es/rss` → 404 · html · 0 ítems
   - `https://ctxt.es/feed` → 404 · html · 0 ítems
 - **Agencia SINC** — no responde
   - `https://www.agenciasinc.es/rss` → 404 · html · 0 ítems
@@ -137,4 +137,4 @@ fuente cabe en una edición diaria o la ahoga.
   - `https://www.agenciasinc.es/feed` → 404 · html · 0 ítems
 
 ---
-Generado por `node _dev/sonda-fuentes.js` · 2026-11-01
+Generado por `node _dev/sonda-fuentes.js` · 2026-12-02
